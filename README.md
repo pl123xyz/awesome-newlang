@@ -35,6 +35,7 @@ Software from the language's creators is almost always included.
 * **[Tezhip and Rumi](https://github.com/ottoman-project/tezhip)** *(Yugo)* - Direct3D (8, 9, 10, 11, and 12), Vulkan, and OpenGL / OpenGL ES / EGL compatibility layer and Rumi SPIR-V, DXBC, DXIL, Direct3D 9 bytecode, GLSL, and Metal Shading Language (MSL) shader compiler. Can be used to play Windows games like GTA 6
 * **[OttoText](https://github.com/ottoman-project/ottotext)** *(Yugo)* - OttoText is a multiscript text shaping, paragraph layout, and glyph rendering engine written in Yugo. It also includes an interactive desktop inspector and OttoFont, a built-in glyph editor.
 * **[Bleed](https://github.com/anomalyco/bleed)** *(Blood)* - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+* **[Cadaver](https://github.com/Archee-Studio/cadaver)** *(Blood)* - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 ## Multimedia
 * **[BulgaWatch](https://github.com/ottoman-project/bulgawatch)** *(Yugo)* - BulgaWatch is a desktop media player for macOS (Apple Silicon) and x86-64 Linux, written in Yugo.
