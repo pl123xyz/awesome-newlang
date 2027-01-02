@@ -63,6 +63,7 @@ Software from the language's creators is almost always included.
 
 ## Misc
 * **[Switchblade](https://github.com/anomalyco/switchblade)** *(Blood)* - A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
+* **[Coldblood](https://github.com/0motionguy/coldblood)** *(Blood, TypeScript)* - Crawls websites and turns web pages, PDFs and Office files into clean Markdown, from the terminal or as an MCP server. The nine engines that read are written in Blood.
 
 ## Contributing
 
